@@ -15,6 +15,7 @@ Notes:
 * Stop acting like we are poor
 * Extensive auto testing
 * **Talk to the top teams before selection**
+* **Research their own design**
 
 Testing Software
 https://synthesis.autodesk.com/ 
