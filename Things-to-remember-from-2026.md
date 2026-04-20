@@ -23,6 +23,7 @@ https://docs.advantagescope.org/
 Engineering requirements:
 
 **Low Center of Gravity**
+
 **Robust**
 * Withstand Sean Driving
 **Neat wiring**
