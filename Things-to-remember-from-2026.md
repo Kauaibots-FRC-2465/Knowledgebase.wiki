@@ -1,18 +1,19 @@
 Notes:
-Aluminum-backed bumpers for stability
-Completely enclosed robot to prevent bumper breakages
-No more painted numbers cause friction on the field wall
-Replace Breakers between competitions
-Ethernet access port for radio
-Cart made of the extrusions, so it can be easily changed between seasons and reassembled
-Cart pieces must all fit in the bumper bag.
-Sponsor plate uses logos, does not write out the sponsor names, make them all white.
-Purchase tinted plexiglass
-Purchase Milwaukee packouts
-Custom-designed odometry wheels for durability (designed by Sean)
-Not all games require April tags for targeting during teleop. It depends on the robot built. Citrus needs no tags, high tide needs tags, high tide intake is in the same spot every time, citrus game pieces shift in the intake
-Beat Blue Thunder
-Stop acting like we are poor
+* Aluminum-backed bumpers for stability
+* Completely enclosed robot to prevent bumper breakages
+* No more painted numbers cause friction on the field wall
+* Replace Breakers between competitions
+* Ethernet access port for radio
+* Cart made of the extrusions, so it can be easily changed between seasons and reassembled
+* Cart pieces must all fit in the bumper bag.
+* Sponsor plate uses logos, does not write out the sponsor names, make them all white.
+* Purchase tinted plexiglass
+* Purchase Milwaukee packouts
+* Custom-designed odometry wheels for durability (designed by Sean)
+* Not all games require April tags for targeting during teleop (2023). It depends on the robot built. Citrus needs no tags, high tide needs tags, high tide intake is in the same spot every time, citrus game pieces shift in the intake
+* Beat Blue Thunder
+* Stop acting like we are poor
+* Extensive auto testing
 
 Testing Software
 https://synthesis.autodesk.com/ 
