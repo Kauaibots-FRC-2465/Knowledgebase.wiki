@@ -15,7 +15,7 @@ Notes:
 * Stop acting like we are poor
 * Extensive auto testing
 * **Talk to the top teams before selection**
-* **Research their own design**
+* **Research old robot designs and other top teams**
 
 Testing Software
 https://synthesis.autodesk.com/ 
