@@ -15,7 +15,7 @@ Notes:
 * Stop acting like we are poor
 * Extensive auto testing
 
-*********** Talking to top teams before selection**********
+********Talking to top teams before selection
 
 Testing Software
 https://synthesis.autodesk.com/ 
