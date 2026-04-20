@@ -14,6 +14,7 @@ Notes:
 * Beat Blue Thunder
 * Stop acting like we are poor
 * Extensive auto testing
+*** Talking to top teams before selection**
 
 Testing Software
 https://synthesis.autodesk.com/ 
@@ -26,8 +27,10 @@ Engineering requirements:
 
 **Robust**
 * Withstand Sean Driving
+
 **Neat wiring**
 * No spark maxes
+
 **Efficient**
 * Placing brings down the elevator at the same time
 * Designed for mechanisms to run at max speed without damage
