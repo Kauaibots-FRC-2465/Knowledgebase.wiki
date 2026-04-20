@@ -14,6 +14,7 @@ Notes:
 * Beat Blue Thunder
 * Stop acting like we are poor
 * Extensive auto testing
+* Delrin Plastic
 * **Talk to the top teams before selection**
 * **Research old robot designs and other top teams**
 
