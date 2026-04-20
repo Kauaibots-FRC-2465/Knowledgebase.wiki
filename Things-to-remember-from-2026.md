@@ -21,27 +21,28 @@ https://docs.advantagescope.org/
 
 
 Engineering requirements:
-Low Center of Gravity
-Robust
+
+**Low Center of Gravity**
+**Robust**
 * Withstand Sean Driving
-Neat wiring
+**Neat wiring**
 * No spark maxes
-Efficient
+**Efficient**
 * Placing brings down the elevator at the same time
 * Designed for mechanisms to run at max speed without damage
 * Dual intake (if there is 2 game pieces, the intake/ indexer should grab both and score both)
 
 ****Robot must be self-reliant (Score and win matches alone, doesn't rely on other robots to play the game, no passing)****
 
-Redundancy
+**Redundancy**
 * Play game and complete tasks alone, but can complete tasks multiple ways (Citrus 2023 climb)
 Complete most, if not all, tasks in the game; go over/under field pieces as well as score.
 
-Hot swappable pieces
+**Hot swappable pieces**
 * Minimal screws to replace pieces, for example, the intake
 * Minimal pieces blocked by other pieces
 
-Extend outside of the frame
+**Extend outside of the frame**
 * Durable
 * Wide
 * Takes up minimal space inside the robot
