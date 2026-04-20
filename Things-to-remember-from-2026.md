@@ -36,6 +36,7 @@ Efficient
 Redundancy
 * Play game and complete tasks alone, but can complete tasks multiple ways (Citrus 2023 climb)
 Complete most, if not all, tasks in the game; go over/under field pieces as well as score.
+
 Hot swappable pieces
 * Minimal screws to replace pieces, for example, the intake
 * Minimal pieces blocked by other pieces
